@@ -10,7 +10,7 @@ La unidad de disco óptico (ODD - Optical Disc Drive) es un periférico de almac
 
 A diferencia de los discos duros magnéticos, estos dispositivos no requieren contacto físico entre el cabezal de lectura y la superficie del disco, lo que se conoce como **lectura óptica**.
 
-![Esquema de funcionamiento de un lector óptico](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/CD-ROM.png/640px-CD-ROM.png)
+![Esquema de funcionamiento de un lector óptico]([https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/CD-ROM.png/640px-CD-ROM.png](https://m.media-amazon.com/images/I/61mKEjdR4WL._AC_UF894,1000_QL80_.jpg))
 *(Imagen representativa: Lente y mecanismo interno de una unidad óptica)*
 
 ---
